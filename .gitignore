@@ -3,4 +3,6 @@ bfl
 .cache
 .direnv
 compile_commands.json
+*.png
+*.bfl
 
