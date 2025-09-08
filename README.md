@@ -20,5 +20,5 @@ License
 -------
 
 This software is licensed under the GNU GPLv3 license. Check
-[LICENSE](LICENSE.rst) for more information.
+[LICENSE](LICENSE) for more information.
 
