@@ -1,0 +1,6 @@
+[Bb]uild*
+bfl
+.cache
+.direnv
+compile_commands.json
+
